@@ -102,17 +102,39 @@ flowchart TD
 * Windows PowerShell or Linux terminal
 * (Optional for local AI) [Ollama](https://ollama.ai) installed with `llama3.2:3b`
 
-### PowerShell Setup Commands
+### Setup Commands
+
+Clone the repository and enter the project directory:
 
 ```powershell
-# Navigate to the workspace
-cd C:\Users\Lenovo\Documents\MINION--PATCH
+git clone https://github.com/nirbhay67/MinionPatch.git
+cd MinionPatch
+```
 
-# Activate virtual environment
+Create and activate a virtual environment:
+
+```powershell
+# Windows PowerShell
+python -m venv .venv
 .\.venv\Scripts\Activate.ps1
+```
 
-# Install in editable mode
+```bash
+# Linux / macOS
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install the package in editable mode (installs `openminion==0.1.1`):
+
+```bash
 pip install -e .
+```
+
+To also install development/testing dependencies (`pytest>=8`):
+
+```bash
+pip install -e ".[dev]"
 ```
 
 ---
